@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Permet à React Router de gérer les routes côté client
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
